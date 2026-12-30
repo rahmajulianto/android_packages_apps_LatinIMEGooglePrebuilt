@@ -1,0 +1,10 @@
+android_app_import {
+    name: "LatinIMEGooglePrebuilt",
+    apk: "LatinIMEGooglePrebuilt.apk",
+    presigned: true,
+    product_specific: true,
+    overrides: ["LatinIME"],
+    dex_preopt: {
+        enabled: false,
+    },
+}
